@@ -1,3 +1,10 @@
 # Studieteknik
 ### Målpind : [Se målpind](https://github.com/NicholasC-C/Studieteknik/wiki/M%C3%A5lpind)
 ### Markdown
+* [Lesson 1](https://github.com/NicholasC-C/Studieteknik/blob/main/lesson1.png)
+* [Lesson 2](https://github.com/NicholasC-C/Studieteknik/blob/main/lesson2.png)
+* [Lesson 3](https://github.com/NicholasC-C/Studieteknik/blob/main/lesson3.png)
+* [Lesson 4](https://github.com/NicholasC-C/Studieteknik/blob/main/lesson4.png)
+* [Lesson 5](https://github.com/NicholasC-C/Studieteknik/blob/main/lesson5.png)
+* [Lesson 6](https://github.com/NicholasC-C/Studieteknik/blob/main/lesson6.png)
+* [Lesson 7](https://github.com/NicholasC-C/Studieteknik/blob/main/lesson7.png)
