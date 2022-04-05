@@ -10,5 +10,5 @@
 * [Lesson 7](https://github.com/NicholasC-C/Studieteknik/blob/main/lesson7.png)
 
 ### Notes for _10 Steps to earning awesome grades (while studying less)_ by Thomas Frank
-* Step 7
+* [Step 7](https://github.com/NicholasC-C/Studieteknik/wiki/Step-7)
 * Step 8
