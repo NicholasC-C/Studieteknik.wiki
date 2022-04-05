@@ -1,6 +1,6 @@
 # Studieteknik
 ### Målpind : [Se målpind](https://github.com/NicholasC-C/Studieteknik/wiki/M%C3%A5lpind)
-### Markdown
+### Markdown lessons
 * [Lesson 1](https://github.com/NicholasC-C/Studieteknik/blob/main/lesson1.png)
 * [Lesson 2](https://github.com/NicholasC-C/Studieteknik/blob/main/lesson2.png)
 * [Lesson 3](https://github.com/NicholasC-C/Studieteknik/blob/main/lesson3.png)
@@ -8,3 +8,5 @@
 * [Lesson 5](https://github.com/NicholasC-C/Studieteknik/blob/main/lesson5.png)
 * [Lesson 6](https://github.com/NicholasC-C/Studieteknik/blob/main/lesson6.png)
 * [Lesson 7](https://github.com/NicholasC-C/Studieteknik/blob/main/lesson7.png)
+
+### _Notes for 10 Steps to earning awesome grades (while studying less)_ by Thomas Frank
