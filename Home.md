@@ -9,4 +9,4 @@
 * [Lesson 6](https://github.com/NicholasC-C/Studieteknik/blob/main/lesson6.png)
 * [Lesson 7](https://github.com/NicholasC-C/Studieteknik/blob/main/lesson7.png)
 
-### _Notes for 10 Steps to earning awesome grades (while studying less)_ by Thomas Frank
+### Notes for _10 Steps to earning awesome grades (while studying less)_ by Thomas Frank
