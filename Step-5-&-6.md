@@ -1,16 +1,17 @@
-## Optimering af arbejdsmiljø
+## Optimizing work enviroment
 
 ### Location
-#### Hjemme
-Hold fritidsaktiveter adskilt fra arbejde
-#### Ude
-Vælg et sted hvor et godt miljø fordres
-#### Fællesskab
-Husk at forventningsafstemme
-### Musik
-#### Musik
-Afsllappende musik
-Cram musik
+#### Home
+* Keep freetime seperate from work
+#### Outside
+Choose a place with a good enviroment
+#### Community
+Remember to have a correct expectation alignment
+
+### Music
+#### Music
+* Relaxing music
+* Cram music (if stressed)
 Platform
 #### White noise
 Ambient noise
@@ -18,16 +19,18 @@ Atmospheric noises
 Podcasts related to topic studying
 
 ### Distractions
-Say no
-Controlled distractions
-Kæledyr
-### Oversigt over opvaer
-High level skema
+* Say no
+* Controlled distractions
+* Pets
 
-### Organisering
-Organise dine ting
-### Opbevaring af ideer
-Write down your ideas
+### Make an overview of the tasks ahead
+* High level agenda
+
+### Organising
+Organise your things
+
+### Idea storage
+* Write down your ideas
 
 ### Apps
 Use apps that promote workflow
