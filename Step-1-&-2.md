@@ -16,16 +16,15 @@ It has the benefit of getting a lot of details in the notes.
 * 3 columns: the cue column, summary colum and note taking column.
 
 ### The mind map:
-The map y
-
-Virker godt. Og expander minden
+The map you made in primary school.
+Works well on expanding the mind.
 
 ### The flow method
-Meget peresoonlig og visuel metode at lave noter på.
-Tegninger i stedet for bare tekst
+A very personal method of taking notes
+Hard to understand for others
 
 ### Write on slide method
-Skriv noter direkte på slides som du får af lærene
-- "The lazy mans approch"
+Write notes directly on the slides the teachers gives out.
+- "The lazy mans approach"
 
 **[Back](https://github.com/NicholasC-C/Studieteknik/wiki/)**
