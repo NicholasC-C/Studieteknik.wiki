@@ -30,7 +30,4 @@ Scrum tools
   * Burn down chart (todo list)
 * Continues delivery (DevOps)
 
-##### Scrum tools
-* Sprintbacklog
-* Productbacklog
-* BurnDownChart
+([Back](https://github.com/NicholasC-C/Studieteknik/wiki/))
