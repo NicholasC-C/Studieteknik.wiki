@@ -1,6 +1,7 @@
-## Step1:
+## Step 1:
 Følg bedre med i timen
 Mød forberedt op
+
 ## Step 2:
 ### General
 Syntaks vs mening
@@ -16,8 +17,13 @@ Write everything down
 
 ### The mind map:
 Som man lavede i folkeskolen.
+
 Virker godt. Og expander minden
 
 ### The flow method
 Meget peresoonlig og visuel metode at lave noter på.
 Tegninger i stedet for bare tekst
+
+### Write on slide method
+Skriv noter direkte på slides som du får af lærene
+- "The lazy mans approch"
