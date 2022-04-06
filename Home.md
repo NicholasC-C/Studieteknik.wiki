@@ -16,9 +16,28 @@
 * [Step 7-8](https://github.com/NicholasC-C/Studieteknik/wiki/Step-7-&-8)
 * [Step 9-10](https://github.com/NicholasC-C/Studieteknik/wiki/Step-9-&-10)
 * [Step 7](https://github.com/NicholasC-C/Studieteknik/wiki/Step-7)
+* [Step 8](https://github.com/NicholasC-C/Studieteknik/wiki/Step-8)
 
-### Work flow models
+## Work flow models
 * Waterfall
 * V-model
 * Agile
-* [Step 8](https://github.com/NicholasC-C/Studieteknik/wiki/Step-8)
+En filosofi
+### Agile
+#### Scrum
+Brug kanban if really tight on time or extream programming if its necces
+3 roles:
+* Productowner
+* Scrummaster
+* Scrumteam
+
+Productowner: customer, boss
+Scrummaster: Project manager
+Scrumteam: Developers
+
+###### Scrum tools
+* Sprintbacklog
+* Productbacklog
+* BurnDownChart
+###### Scrum meetings
+Daily 10 minute meetings
