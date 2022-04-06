@@ -30,12 +30,6 @@ Scrum tools
   * Burn down chart (todo list)
 * Continues delivery (DevOps)
 
-
-
-Productowner: customer, boss
-Scrummaster: Project manager
-Scrumteam: Developers
-
 ##### Scrum tools
 * Sprintbacklog
 * Productbacklog
