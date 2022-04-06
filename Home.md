@@ -16,4 +16,9 @@
 * [Step 7-8](https://github.com/NicholasC-C/Studieteknik/wiki/Step-7-&-8)
 * [Step 9-10](https://github.com/NicholasC-C/Studieteknik/wiki/Step-9-&-10)
 * [Step 7](https://github.com/NicholasC-C/Studieteknik/wiki/Step-7)
+
+### Work flow models
+* Waterfall
+* V-model
+* Agile
 * [Step 8](https://github.com/NicholasC-C/Studieteknik/wiki/Step-8)
