@@ -34,3 +34,5 @@ Use apps that promote workflow
 
 ### Have 2 brains
 Seperate your job, school and life
+
+**[Back](https://github.com/NicholasC-C/Studieteknik/wiki/)**
