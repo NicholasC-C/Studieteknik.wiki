@@ -1,54 +1,52 @@
 # Step 3:
 ### Get more out of your textbook
-Ik læs alt
+Don't read everything
 
 ### What do you need to know
-Find ud af hvad du bliver testet i
+Learn what you will be tested at.
 
 ### Textbook zombie
-Fokuser på at læse når du læser
+Focus on what you are reading
 
 ### Reading strategies
-SQ3R & SQ4R
-SCAR
+* SQ3R & SQ4R
+* SCAR
 
 ### Methods of reading
-Skim teksten
-Læs teksten bagfra
-Stil spørgsmål til teksten
+* Skim the text
+* Read the text backwards
+* Question the text
 
 ### Formatting
-Hold øje med hvordan det er sat op og formateret
+Note how the text is formatted
 
 ### Take notes
-Take notes
-Mark text in the book
-
-### Plan like a general
+* Take notes
+* Mark text in the book
 
 ### Planning vs robot mode
-Planning mode
-Doing mode (robot)
+* Planning mode
+* Doing mode (robot)
 
 ### Captain america method
-Del dine opgaver op, ud fra de ressorucer du har
+Divide the assignment into bites
 
 ### Plan your time
-Time boxing
+* Time boxing
 
 ### Week-plan
-Plan on a sunday
+* Plan on a sunday
 
 ### Daily planning
-Solidt overblik
-Slap af
-God vane
+* Solid overview
+* Relax
+* Good habits
 
 ### Fudge ratio
-75 minutter > acutal time
+75 minutes > actual time
 45 minutes > estimated time
 75 / 45 = 1.67
 
-Find ratio af hvor effektiv du arbejder
+Find ratio of how effective you are working
 
 **[Back](https://github.com/NicholasC-C/Studieteknik/wiki/)**
