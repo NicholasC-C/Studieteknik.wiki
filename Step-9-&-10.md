@@ -1,11 +1,11 @@
 ### Do a brain dump
-Skriv alt hvad du ved om et emne ned
+Write everything you know down
 
 ### Develop focus and key questions
-Definer fokus for opgaven
+Define focus for the task ahead
 
 ### Conduct better research
-Brug kun tid til at undersøge relavente kilder
+Only use time on relevant sources
 Research like an algoritm
 
 ### Write an awful first draft
