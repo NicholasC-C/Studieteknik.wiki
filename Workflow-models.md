@@ -30,4 +30,4 @@ Scrum tools
   * Burn down chart (todo list)
 * Continues delivery (DevOps)
 
-([Back](https://github.com/NicholasC-C/Studieteknik/wiki/))
+**[Back](https://github.com/NicholasC-C/Studieteknik/wiki/)**
