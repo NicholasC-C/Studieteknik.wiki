@@ -1,22 +1,22 @@
 ## Step 1:
-Følg bedre med i timen
-Mød forberedt op
+Pay more attention in class
+Meet up prepared for class
 
 ## Step 2:
 ### General
-Syntaks vs mening
-Drawbacks og benefits of writing notes on PC or paper. 170 words pr minut on paper and 300 pr minut on pc
+Syntax vs meaning
+Drawbacks og benefits of writing notes on PC or paper. 170 words pr. minute on paper and 300 words pr. minute on pc.
 
 ### The outline method
-Herakist opbygget med underpunkter og underpunkter til det
-Styrker: efektik til at sørge for at alle detajljerme kommer med
+Hierarchical structure for notes
+It has the benefit of getting a lot of details in the notes.
 
-### The cornell method:
-Write everything down
-3 columns: cue column, sumary colum and note taking column
+### The Cornell method:
+* Write everything down.
+* 3 columns: the cue column, summary colum and note taking column.
 
 ### The mind map:
-Som man lavede i folkeskolen.
+The map y
 
 Virker godt. Og expander minden
 
