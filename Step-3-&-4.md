@@ -50,3 +50,5 @@ God vane
 75 / 45 = 1.67
 
 Find ratio af hvor effektiv du arbejder
+
+**[Back](https://github.com/NicholasC-C/Studieteknik/wiki/)**
