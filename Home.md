@@ -3,9 +3,9 @@
 ### BurnDownChart : [Se chart](https://github.com/NicholasC-C/Studieteknik/projects/1)
 ### Planlægning af projekter : [Se side](https://github.com/NicholasC-C/Studieteknik/wiki/Planl%C3%A6gning-af-projekter)
 ### Workflow-modeller : [Se modeller](https://github.com/NicholasC-C/Studieteknik/wiki/Workflow-modeller)  
-  
-  
-  
+
+<br>
+   
 ### Markdown lessons
 * [Lesson 1](https://github.com/NicholasC-C/Studieteknik/blob/main/lesson1.png)
 * [Lesson 2](https://github.com/NicholasC-C/Studieteknik/blob/main/lesson2.png)
