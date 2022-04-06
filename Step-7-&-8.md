@@ -29,3 +29,5 @@ It is defined by 4 steps:
 
 #### Spaced repition
 Anki program is a great tool to help remembering 
+* Create your own flashcards
+* Greatly helps learning with the use of spaced repition
