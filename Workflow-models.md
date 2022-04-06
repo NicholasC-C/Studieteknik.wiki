@@ -17,11 +17,11 @@ Agile tools:
 
 Scrum tools
 * 3 roles
-  * Product owner
-  * Scrum master
-  * Scrum team
+  * Product owner (Customer, bosses)
+  * Scrum master (Project leader)
+  * Scrum team (Developers)
 * 3 ceremonies
-  * Sprint planning  workshop
+  * Sprint planning workshop
   * Daily scrum
   * Sprint review meeting
 * 3 tools
