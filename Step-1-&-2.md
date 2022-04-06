@@ -27,3 +27,5 @@ Tegninger i stedet for bare tekst
 ### Write on slide method
 Skriv noter direkte på slides som du får af lærene
 - "The lazy mans approch"
+
+**[Back](https://github.com/NicholasC-C/Studieteknik/wiki/)**
