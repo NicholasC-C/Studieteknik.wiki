@@ -1,5 +1,6 @@
 # Studieteknik
 ### Målpind : [Se målpind](https://github.com/NicholasC-C/Studieteknik/wiki/M%C3%A5lpind)
+### BurnDownChart : [Se chart](https://github.com/NicholasC-C/Studieteknik/projects/1)
 ### Markdown lessons
 * [Lesson 1](https://github.com/NicholasC-C/Studieteknik/blob/main/lesson1.png)
 * [Lesson 2](https://github.com/NicholasC-C/Studieteknik/blob/main/lesson2.png)
