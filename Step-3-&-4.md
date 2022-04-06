@@ -35,3 +35,18 @@ Del dine opgaver op, ud fra de ressorucer du har
 
 ### Plan your time
 Time boxing
+
+### Week-plan
+Plan on a sunday
+
+### Daily planning
+Solidt overblik
+Slap af
+God vane
+
+### Fudge ratio
+75 minutter > acutal time
+45 minutes > estimated time
+75 / 45 = 1.67
+
+Find ratio af hvor effektiv du arbejder
