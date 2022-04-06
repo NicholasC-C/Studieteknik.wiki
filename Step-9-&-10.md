@@ -9,3 +9,5 @@ Brug kun tid til at undersøge relavente kilder
 Research like an algoritm
 
 ### Write an awful first draft
+
+**[Back](https://github.com/NicholasC-C/Studieteknik/wiki/)**
