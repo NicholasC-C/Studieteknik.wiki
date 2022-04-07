@@ -4,5 +4,9 @@
 ## Wireframe
 ![wireframe](https://user-images.githubusercontent.com/92019766/162155365-91a10e16-6a42-4169-a395-818cde80242c.png)
 
+## Mockup
+![image](https://user-images.githubusercontent.com/92019766/162159230-edaecff3-6023-4e2a-9e82-924bbfc71a34.png)
+
+
 
 **[Back](https://github.com/NicholasC-C/Studieteknik/wiki/)**
